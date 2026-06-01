@@ -1321,10 +1321,6 @@ loop: "{{ users }}"
 10.  OLAM will execute the playbook on the specified servers, changing the user permissions for the specified directory to users `user1` and `user2` in this example.
 11.  Make sure to replace `/path/to/directory` with the actual path of the directory you want to change permissions for, and update the list of users as per your requirements.
 12.  Ensure that you have proper SSH connectivity and the necessary privileges to change permissions on the target servers. The following code snippet is a simple, canned YAML file depicting file permissions:
-
-    ```
-
-    ```yaml
     ---
     - name: Change file permissions
       hosts: olam-test-1, olam-test-2
